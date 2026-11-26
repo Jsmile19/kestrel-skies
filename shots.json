@@ -1,0 +1,6 @@
+[
+  {"name":"cover","url":"/?shot=cover&seed=1","file":"screenshots/1-cover.jpg","width":1280,"height":800,"description":"K-7 Courier on coastal final approach, gear down, gates and runway ahead."},
+  {"name":"rings","url":"/?shot=rings&seed=1","file":"screenshots/2-rings.jpg","width":1280,"height":800,"description":"High-speed Ring Run with a centred golden gate and the volcano beyond."},
+  {"name":"drop","url":"/?shot=drop&seed=1","file":"screenshots/3-drop.jpg","width":1280,"height":800,"description":"Parachute supply crate descending toward the harbour marker."},
+  {"name":"landing","url":"/?shot=landing&seed=1","file":"screenshots/4-landing.jpg","width":1280,"height":800,"description":"Gentle flare at runway 00 with gear down and full instruments."}
+]
